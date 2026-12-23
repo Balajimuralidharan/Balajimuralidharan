@@ -172,8 +172,9 @@ Swami Dayananda College of Arts and Science
 2021 – 2024 | CGPA: 8.95
 
 **Additional Qualifications**
-- PGDCA
-- ADCA
+- Artificial Intelligence – Skill India, through NIIT at Achariya Infotech.
+- BDU SUITS – Completed four certifications.
+- English Typing – Course completed
 
 ---
 
