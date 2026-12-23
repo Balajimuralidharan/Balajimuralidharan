@@ -34,6 +34,20 @@ An enhanced institute management application featuring student management, atten
 
 ---
 
+---
+
+## 🌐 My Portfolio Websites
+
+Explore my personal portfolio websites to learn more about my development journey, technical skills and projects.
+
+### Portfolio 1 – Balaji Portfolio
+🔗 https://balajiportfolio-omega.vercel.app/
+
+### Portfolio 2 – Balaji Webfolio
+🔗 https://balajiwebfolio.vercel.app/
+
+Both portfolios showcase my passion for web development, creativity and continuous learning.
+
 ## 💻 Technical Skills
 
 **Programming Languages**
