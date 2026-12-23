@@ -30,13 +30,27 @@ Explore my personal websites to learn more about my skills, development journey 
 
 ## 🚀 Featured Projects
 
-### 1. AIT Attendance Management System – V1
+### 1. AIT Attendance Management System – V1.0.0
 
 A student attendance management application with administrator authentication, attendance tracking, an AI-powered assistant and a Windows desktop interface.
 
-**Technologies:** Python, FastAPI, React, MySQL, SQLAlchemy, LangGraph, PyWebView.
+**Key Features:**
+- 🔐 Admin Login
+- 👨‍🎓 Student Management
+- 📅 Attendance Management
+- 🤖 AI Assistant
+- 🖥️ Windows Desktop Application
+- 📦 Windows Installer
 
-🔗 [GitHub Repository](https://github.com/Balajimuralidharan/AIT-Attendance-Management-System)
+**Technologies:** Python, FastAPI, React, MySQL, SQLAlchemy, LangGraph, PyWebView, PyInstaller, Inno Setup.
+
+**Project Links:**
+- 💻 [GitHub Repository – Source Code](https://github.com/Balajimuralidharan/AIT-Attendance-Management-System)
+- 🚀 [Download V1.0.0 – Windows Installer](https://github.com/Balajimuralidharan/AIT-Attendance-Management-System/releases/tag/v1.0.0)
+
+**Desktop Packaging:** PyInstaller and Inno Setup.
+
+**Release:** V1.0.0 | **Platform:** Windows
 
 ### 2. AIT Campus360 – V2.0.0
 
@@ -56,8 +70,9 @@ An enhanced institute management system designed to simplify institutional opera
 - 📂 Excel Data Management
 - 💳 Billing & Payments
 - 🖥️ Windows Desktop Application
+- 📦 Windows Installer
 
-**Technologies:** Python, FastAPI, React, MySQL, SQLAlchemy, JavaScript, LangGraph, PyWebView.
+**Technologies:** Python, FastAPI, React, MySQL, SQLAlchemy, JavaScript, LangGraph, PyWebView, PyInstaller, Inno Setup.
 
 **Project Links:**
 
@@ -65,7 +80,9 @@ An enhanced institute management system designed to simplify institutional opera
 - 📸 [Application Screenshots](https://github.com/Balajimuralidharan/AIT-Campus360-V2#application-screenshots)
 - 🚀 [Download AIT Campus360 V2.0.0 – Windows Installer](https://github.com/Balajimuralidharan/AIT-Campus360-V2/releases/tag/v2.0.0)
 
-**Release:** v2.0.0 | **Platform:** Windows
+**Desktop Packaging:** PyInstaller and Inno Setup.
+
+**Release:** V2.0.0 | **Platform:** Windows
 
 ---
 
@@ -165,6 +182,12 @@ A responsive online bookstore application.
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+
+### Desktop Development & Packaging
+
+![PyWebView](https://img.shields.io/badge/PyWebView-3776AB?style=for-the-badge)
+![PyInstaller](https://img.shields.io/badge/PyInstaller-FFD43B?style=for-the-badge&logo=python&logoColor=black)
+![Inno Setup](https://img.shields.io/badge/Inno%20Setup-0078D4?style=for-the-badge)
 
 ### Tools
 
