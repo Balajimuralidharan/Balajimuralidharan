@@ -86,6 +86,23 @@ An enhanced institute management application featuring student management, atten
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
 
 
+---
+
+## 🧠 LeetCode & Problem Solving
+
+I consistently practice Data Structures and Algorithms to improve my coding skills, logical thinking and problem-solving abilities.
+
+- 🔥 500 Days Badge on LeetCode
+- 💻 Daily coding practice
+- ☕ Strong focus on Java problem solving
+- 🗄️ SQL and database problem solving
+- 🧩 Dynamic Programming, Arrays, Hash Tables and Backtracking
+
+### LeetCode Statistics
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Balaji__05?theme=dark&ext=heatmap)](https://leetcode.com/u/Balaji__05/)
+
+🔗 **[Visit My LeetCode Profile](https://leetcode.com/u/Balaji__05/)**
 ## 📚 Education
 
 - **Bachelor of Computer Applications (BCA)** – CGPA: 8.95
